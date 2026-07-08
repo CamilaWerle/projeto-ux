@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viva Seguro - Guia de Acessibilidade Digital para Idosos</title>
+    <!-- Tailwind CSS para estilização rápida e responsiva -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome para ícones fáceis de visualizar -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans min-h-screen flex flex-col antialiased">
+
+    <!-- INPUTS DE CONTROLE DE FONTE (Ocultos para o funcionamento do controle via CSS) -->
+    <input type="radio" id="fonte-normal" name="tamanho-fonte" class="hidden" checked>
+    <input type="radio" id="fonte-grande" name="tamanho-fonte" class="hidden">
+    <input type="radio" id="fonte-extra" name="tamanho-fonte" class="hidden">
+
+    <!-- WRAPPER PRINCIPAL QUE RESPONDE ÀS MUDANÇAS DE FONTE -->
+    <main class="flex-grow w-full max-w-4xl mx-auto px-4 py-6 md:py-10">
+
+        <!-- Barra de Acessibilidade Fixa no Topo -->
+        <div class="bg-slate-800 border-2 border-slate-700 rounded-2xl p-4 mb-8 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-xl">
+            <div class="flex items-center gap-3">
+                <i class="fa-solid text-amber-400 fa-universal-access text-3xl" aria-hidden="true"></i>
+                <span class="texto-acessivel-corpo font-bold text-slate-200">Ajuste o tamanho da letra:</span>
+            </div>
+            <div class="flex gap-2 w-full sm:w-auto">
+                <label for="fonte-normal" class="flex-1 text-center sm:flex-none cursor-pointer bg-slate-700 hover:bg-slate-600 active:bg-amber-500 py-3 px-5 rounded-xl font-bold text-lg border-2 border-slate-600 transition duration-150">
+                    A
+                </label>
+                <label for="fonte-grande" class="flex-1 text-center sm:flex-none cursor-pointer bg-slate-700 hover:bg-slate-600 active:bg-amber-500 py-3 px-5 rounded-xl font-bold text-xl border-2 border-slate-600 transition duration-150">
+                    A+
+                </label>
+                <label for="fonte-extra" class="flex-1 text-center sm:flex-none cursor-pointer bg-slate-700 hover:bg-slate-600 active:bg-amber-500 py-3 px-5 rounded-xl font-bold text-2xl border-2 border-slate-600 transition duration-150">
+                    A++
+                </label>
+            </div>
+        </div>
+
+        <!-- SEÇÃO 1: BANNER INICIAL E AJUDA EM DESTAQUE -->
+        <section class="relative bg-gradient-to-br from-indigo-900 to-slate-850 rounded-3xl border-4 border-indigo-500 p-6 md:p-10 mb-10 shadow-2xl overflow-hidden" aria-labelledby="titulo-banner">
+            <div class="absolute -right-10 -bottom-10 opacity-10 text-[12rem] pointer-events-none">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            
+            <div class="relative z-10">
+                <span class="bg-indigo-500 text-white font-bold text-sm md:text-base px-4 py-1.5 rounded-full uppercase tracking-wider mb-4 inline-block">
+                    Espaço Seguro da Pessoa Idosa
+                </span>
+                <h1 id="titulo-banner" class="texto-acessivel-banner text-white mb-4">
+                    Navegue na Internet com Confiança e Segurança
+                </h1>
+                <p class="texto-acessivel-corpo text-slate-300 mb-8 max-w-2xl">
+                    O mundo digital é repleto de oportunidades para conversar, aprender e se divertir. Nós ajudamos você a aproveitar tudo isso de forma simples e totalmente protegida.
+                </p>
+
+                <!-- Botão de Ajuda Rápida em Alto Destaque -->
+                <div class="bg-amber-500/10 border-2 border-amber-500 rounded-2xl p-4 md:p-6 mb-2">
+                    <p class="texto-acessivel-corpo text-amber-300 font-bold mb-3">
+                        ⚠️ Está com alguma dúvida urgente ou suspeita que caiu em um golpe agora?
+                    </p>
+                    <a href="#ajuda-urgente" class="inline-flex items-center justify-center gap-3 w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold texto-acessivel-corpo py-5 px-8 rounded-2xl shadow-lg transform active:scale-95 transition duration-150 focus:ring-4 focus:ring-white">
+                        <i class="fa-solid fa-phone-volume text-2xl" aria-hidden="true"></i>
+                        PREFIRO AJUDA URGENTE AGORA
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 2: DICAS IMPORTANTES DE SEGURANÇA -->
+        <section class="mb-12" aria-labelledby="titulo-dicas">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="bg-blue-500 text-slate-950 p-3 rounded-2xl">
+                    <i class="fa-solid fa-lightbulb text-2xl" aria-hidden="true"></i>
+                </div>
+                <h2 id="titulo-dicas" class="texto-acessivel-titulo text-white">
+                    Dicas de Ouro para a sua Proteção
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 gap-6">
+                <!-- Card Dica 1 -->
+                <article class="bg-slate-800/80 border-2 border-slate-700 hover:border-blue-500 rounded-2xl p-6 transition duration-200">
+                    <div class="flex flex-col md:flex-row gap-4 items-start">
+                        <span class="bg-blue-500 text-slate-950 font-black text-2xl w-12 h-12 flex items-center justify-center rounded-xl shrink-0">1</span>
+                        <div>
+                            <h3 class="texto-acessivel-titulo text-blue-400 mb-2">Atenção com Mensagens de Desconhecidos</h3>
+                            <p class="texto-acessivel-corpo text-slate-300">
+                                Evite clicar em links ou baixar arquivos de mensagens que chegam no seu WhatsApp vindas de números que você não tem salvo nos contatos.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card Dica 2 -->
+                <article class="bg-slate-800/80 border-2 border-slate-700 hover:border-blue-500 rounded-2xl p-6 transition duration-200">
+                    <div class="flex flex-col md:flex-row gap-4 items-start">
+                        <span class="bg-blue-500 text-slate-950 font-black text-2xl w-12 h-12 flex items-center justify-center rounded-xl shrink-0">2</span>
+                        <div>
+                            <h3 class="texto-acessivel-titulo text-blue-400 mb-2">Crie Senhas que Ninguém Adivinhe</h3>
+                            <p class="texto-acessivel-corpo text-slate-300">
+                                Não utilize seu nome, sobrenome ou data de nascimento como senha. Prefira misturar palavras simples que você se lembre com números e símbolos (como @, # ou $).
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card Dica 3 -->
+                <article class="bg-slate-800/80 border-2 border-slate-700 hover:border-blue-500 rounded-2xl p-6 transition duration-200">
+                    <div class="flex flex-col md:flex-row gap-4 items-start">
+                        <span class="bg-blue-500 text-slate-950 font-black text-2xl w-12 h-12 flex items-center justify-center rounded-xl shrink-0">3</span>
+                        <div>
+                            <h3 class="texto-acessivel-titulo text-blue-400 mb-2">Ative a Confirmação em Duas Etapas</h3>
+                            <p class="texto-acessivel-corpo text-slate-300">
+                                Essa é uma tranca extra no seu WhatsApp. Com ela ativa, mesmo que clonem seu número, ninguém consegue acessar suas conversas sem a sua senha secreta de 6 dígitos.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 3: SEUS DIREITOS NA INTERNET -->
+        <section class="bg-indigo-950/40 border-2 border-indigo-900 rounded-3xl p-6 md:p-8 mb-12" aria-labelledby="titulo-direitos">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="bg-indigo-500 text-white p-3 rounded-2xl">
+                    <i class="fa-solid fa-gavel text-2xl" aria-hidden="true"></i>
+                </div>
+                <h2 id="titulo-direitos" class="texto-acessivel-titulo text-white">
+                    Seus Direitos e Leis de Proteção
+                </h2>
+            </div>
+            
+            <p class="texto-acessivel-corpo text-slate-300 mb-6">
+                Você não está desamparado na internet! Existem leis criadas especificamente para defender a sua privacidade e segurança no ambiente digital.
+            </p>
+
+            <div class="space-y-6">
+                <!-- Direito 1: LGPD -->
+                <div class="border-l-4 border-indigo-500 pl-4 py-1">
+                    <h3 class="texto-acessivel-titulo text-indigo-300 mb-2">Lei Geral de Proteção de Dados (LGPD)</h3>
+                    <p class="texto-acessivel-corpo text-slate-300">
+                        Você tem o direito de exigir que qualquer empresa apague as suas informações pessoais (como CPF, telefone e endereço) dos sistemas deles se você não quiser mais receber cobranças ou propagandas.
+                    </p>
+                </div>
+
+                <!-- Direito 2: Estatuto do Idoso -->
+                <div class="border-l-4 border-indigo-500 pl-4 py-1">
+                    <h3 class="texto-acessivel-titulo text-indigo-300 mb-2">Direito ao Atendimento Prioritário</h3>
+                    <p class="texto-acessivel-corpo text-slate-300">
+                        Caso sofra algum golpe digital, o Estatuto da Pessoa Idosa garante que você tenha atendimento preferencial e prioritário em delegacias, tribunais de justiça e canais de suporte de bancos para resolver o problema rapidamente.
+                    </p>
+                </div>
+
+                <!-- Direito 3: Marco Civil -->
+                <div class="border-l-4 border-indigo-500 pl-4 py-1">
+                    <h3 class="texto-acessivel-titulo text-indigo-300 mb-2">Garantia de Conexão Segura</h3>
+                    <p class="texto-acessivel-corpo text-slate-300">
+                        O Marco Civil da Internet assegura que a sua navegação seja privada. Nenhum provedor de internet pode monitorar ou vender as páginas que você acessa ou as coisas que você pesquisa online.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 4: COMO IDENTIFICAR GOLPES NO DIA A DIA -->
+        <section class="mb-12" aria-labelledby="titulo-golpes">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="bg-red-500 text-slate-950 p-3 rounded-2xl">
+                    <i class="fa-solid fa-eye text-2xl" aria-hidden="true"></i>
+                </div>
+                <h2 id="titulo-golpes" class="texto-acessivel-titulo text-white">
+                    Como Reconhecer Golpes Comuns
+                </h2>
+            </div>
+
+            <p class="texto-acessivel-corpo text-slate-300 mb-6">
+                Criminosos tentam usar a pressa ou o medo para enganar as pessoas. Fique atento a estes três sinais clássicos de que uma mensagem ou ligação pode ser mentira:
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Sinal 1: Urgência -->
+                <div class="bg-slate-800 border-2 border-slate-700 rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="text-red-400 text-3xl mb-4">
+                            <i class="fa-solid fa-hourglass-half" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="texto-acessivel-titulo text-slate-200 mb-3">O Senso de Urgência</h3>
+                        <p class="texto-acessivel-corpo text-slate-400">
+                            Mensagens como: <em>"Sua conta será bloqueada hoje se você não clicar aqui!"</em>. Desconfie. Bancos e serviços legítimos nunca dão prazos curtos sob ameaça de bloqueio imediato por mensagem.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Sinal 2: Dinheiro Fácil -->
+                <div class="bg-slate-800 border-2 border-slate-700 rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="text-emerald-400 text-3xl mb-4">
+                            <i class="fa-solid fa-hand-holding-dollar" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="texto-acessivel-titulo text-slate-200 mb-3">Prêmios ou Dinheiro Fácil</h3>
+                        <p class="texto-acessivel-corpo text-slate-400">
+                            Promessas de saques de dinheiro esquecido, prêmios acumulados de sorteios que você nunca participou ou produtos caros de graça. Lembre-se: dinheiro fácil na internet não existe.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Sinal 3: Pedido de Senhas -->
+                <div class="bg-slate-800 border-2 border-slate-700 rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="text-amber-400 text-3xl mb-4">
+                            <i class="fa-solid fa-key" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="texto-acessivel-titulo text-slate-200 mb-3">Pedido de Senhas ou Códigos</h3>
+                        <p class="texto-acessivel-corpo text-slate-400">
+                            Pessoas ligando dizendo ser do seu banco e pedindo para você confirmar sua senha, digitar no teclado do telefone ou ler em voz alta um código que chegou por SMS. Desligue na hora!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 5: CENTRAL DE AJUDA URGENTE (ÂNCORA) -->
+        <section id="ajuda-urgente" class="bg-slate-950 border-4 border-amber-500 rounded-3xl p-6 md:p-10 mb-6 shadow-2xl">
+            <div class="flex items-center gap-3 mb-6">
+                <span class="bg-amber-500 text-slate-950 p-3 rounded-2xl font-bold">
+                    <i class="fa-solid fa-kit-medical text-2xl" aria-hidden="true"></i>
+                </span>
+                <h2 class="texto-acessivel-titulo text-amber-400">
+                    O que fazer se desconfiar de algo agora?
+                </h2>
+            </div>
+
+            <p class="texto-acessivel-corpo text-slate-200 mb-6">
+                Se você clicou em algo suspeito, fez uma transferência Pix que acha que foi um golpe, ou está com medo de uma mensagem, siga este passo a passo imediato:
+            </p>
+
+            <ol class="space-y-4 mb-8 texto-acessivel-corpo text-slate-300 list-decimal list-inside">
+                <li class="pl-2"><strong>Não faça nenhuma nova transferência de dinheiro.</strong></li>
+                <li class="pl-2"><strong>Não responda mais à pessoa</strong> que está enviando mensagens ou ligando.</li>
+                <li class="pl-2"><strong>Fale imediatamente com alguém da sua confiança</strong> (filho, neto, vizinho ou amigo) e explique o que aconteceu.</li>
+                <li class="pl-2">Se enviou dinheiro, ligue diretamente para o <strong>número oficial de atendimento do seu banco</strong> para bloquear o envio.</li>
+            </ol>
+
+            <div class="bg-slate-900 border-2 border-slate-800 rounded-2xl p-6">
+                <h3 class="texto-acessivel-titulo text-slate-200 mb-4 text-center">Números de Telefone Úteis</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="flex items-center justify-between bg-slate-800 p-4 rounded-xl border border-slate-700">
+                        <div>
+                            <p class="text-slate-400 font-bold text-sm">POLÍCIA MILITAR</p>
+                            <p class="text-white text-xl font-black">Ligue 190</p>
+                        </div>
+                        <i class="fa-solid fa-phone text-blue-400 text-xl" aria-hidden="true"></i>
+                    </div>
+                    <div class="flex items-center justify-between bg-slate-800 p-4 rounded-xl border border-slate-700">
+                        <div>
+                            <p class="text-slate-400 font-bold text-sm">DEFESA DO CONSUMIDOR</p>
+                            <p class="text-white text-xl font-black">Ligue 151</p>
+                        </div>
+                        <i class="fa-solid fa-phone text-blue-400 text-xl" aria-hidden="true"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ DO APLICATIVO -->
+    <footer class="bg-slate-950 py-10 border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-6 text-center text-slate-400 space-y-3">
+            <p class="text-lg font-bold text-slate-200">Viva Seguro Digital</p>
+            <p class="text-base text-slate-400">Guia interativo adaptado para acessibilidade de pessoas idosas.</p>
+            <div class="text-xs text-slate-500 pt-4">
+                As informações deste aplicativo têm caráter educativo e preventivo. Em caso de golpes financeiros graves, procure orientação jurídica ou policial.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
